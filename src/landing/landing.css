@@ -63,7 +63,7 @@
   opacity: 0;
 }
 .lu-root[data-mode="css"] .lu-atmos__orb { opacity: 0.16; transition: opacity 1s var(--ease); }
-.lu-root[data-mode="css"][data-current="0"] .lu-atmos__orb,
+.lu-root[data-mode="css"][data-current="0"] .lu-atmos__orb { opacity: 0.68; }
 .lu-root[data-mode="css"][data-current="7"] .lu-atmos__orb { opacity: 0.9; }
 
 .lu-canvas {
