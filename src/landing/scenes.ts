@@ -83,7 +83,7 @@ const L = (l: Partial<Look>): Look => ({
 
 /** wide / landscape — one entry per STOP */
 export const LOOKS_DESKTOP: Look[] = [
-  L({ oy: 0.14, sc: 0.92, spin: 0.06, mood: 0.15, glowY: 0.25, glowI: 1.0 }), // core
+  L({ oy: 0.14, sc: 0.92, spin: 0.06, dim: 0.72, mood: 0.15, glowY: 0.25, glowI: 0.78 }), // core
   L({ oy: 0.0, sc: 1.28, rx: 0.1, ry: 0.0, spin: 0.035, dim: 0.62, size: 0.85, mood: 0.35, glowI: 0.45 }), // dispersal
   L({ ox: 0.2, oy: 0.02, sc: 1.05, rx: 0.2, ry: 0.5, spin: 0.045, dim: 0.95, mood: 0.45, glowX: 0.3, glowI: 0.8 }), // neural
   L({ ox: 0.04, oy: 0.05, sc: 0.98, rx: 0.08, ry: 0.12, spin: 0, mood: 0.2, flat: true, glowY: 0.15, glowI: 0.8 }), // auto
@@ -98,7 +98,7 @@ export const LOOKS_DESKTOP: Look[] = [
 
 /** portrait / phones — one entry per STOP */
 export const LOOKS_MOBILE: Look[] = [
-  L({ oy: 0.155, sc: 1.0, spin: 0.05, mood: 0.15, glowY: 0.35, glowI: 1.0 }),
+  L({ oy: 0.155, sc: 1.0, spin: 0.05, dim: 0.72, mood: 0.15, glowY: 0.35, glowI: 0.78 }),
   L({ oy: 0.14, sc: 1.05, rx: 0.1, ry: 0.0, spin: 0.03, dim: 0.62, size: 0.85, mood: 0.35, glowY: 0.3, glowI: 0.45 }),
   L({ oy: 0.0, sc: 0.85, rx: 0.2, ry: 0.5, spin: 0.04, dim: 0.9, mood: 0.45, glowY: 0.1, glowI: 0.8 }),
   L({ oy: 0.02, sc: 0.95, rx: 0.08, ry: 0.12, spin: 0, mood: 0.2, flat: true, glowY: 0.12, glowI: 0.8 }),
